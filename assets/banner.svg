@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" role="img" aria-labelledby="t d">
+  <title id="t">Dhananjaya Senadheera</title>
+  <desc id="d">Backend engineer in Exeter, UK. .NET Core, Azure and microservices. Now integrating AI into software.</desc>
+  <clipPath id="r"><rect width="900" height="320" rx="14"/></clipPath>
+  <g clip-path="url(#r)">
+    <rect width="900" height="320" fill="#10243f"/>
+    <path d="M0 236 C150 181 300 281 450 226 S750 166 900 211 V320 H0 Z" fill="#17365f"/>
+    <path d="M0 282 C170 236 320 314 480 270 S780 222 900 264 V320 H0 Z" fill="#1c4273"/>
+    <circle cx="806" cy="46" r="4" fill="#7cc4ff"/>
+    <circle cx="850" cy="80" r="3" fill="#7cc4ff"/>
+    <circle cx="764" cy="84" r="3" fill="#7cc4ff"/>
+  </g>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+    <text x="46" y="78" font-size="24" font-weight="600" letter-spacing="2.4" fill="#9fd0ff">BACKEND ENGINEER · EXETER, UK</text>
+    <text x="46" y="156" font-size="58" font-weight="700" fill="#ffffff">Dhananjaya Senadheera</text>
+    <text x="46" y="210" font-size="30" fill="#d6e6f7">.NET Core, Azure and microservices.</text>
+    <text x="46" y="250" font-size="30" fill="#d6e6f7">Now integrating AI into software.</text>
+  </g>
+</svg>
